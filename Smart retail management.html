@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Susmita's World - শাড়ি ও অন্যান্য সামগ্রী</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fcf8f8;
+            color: #333;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #4A0E17; /* সুন্দর রয়েল মেরুন কালার */
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            font-family: 'Georgia', serif;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Banner */
+        .banner {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .banner-text h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Product Section */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #4A0E17;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: #A22F42;
+            margin: 10px auto 0;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        .order-btn {
+            display: inline-block;
+            background-color: #A22F42;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 10px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .order-btn:hover {
+            background-color: #4A0E17;
+        }
+
+        /* Contact & Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        .footer-info {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .fb-button {
+            display: inline-block;
+            background-color: #1877F2;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .fb-button:hover {
+            background-color: #145dbf;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            .banner { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Susmita's World</h1>
+        <p>আপনার পছন্দের শাড়ি ও আকর্ষণীয় সামগ্রীর বিশ্বস্ত প্রতিষ্ঠান</p>
+    </header>
+
+    <!-- Banner -->
+    <div class="banner">
+        <div class="banner-text">
+            <h2>ঐতিহ্য ও আধুনিকতার অপূর্ব সংমিশ্রণ</h2>
+            <p>সেরা মানের শাড়ি কিনুন সুলভ মূল্যে</p>
+        </div>
+    </div>
+
+    <!-- Products -->
+    <div class="container">
+        <h2 class="section-title">আমাদের কালেকশন</h2>
+        <div class="products-grid">
+            
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=400&q=80" alt="Saree" class="product-img">
+                <div class="product-info">
+                    <h3>এক্সক্লুসিভ জামদানী শাড়ি</h3>
+                    <p>যেকোনো উৎসবের জন্য প্রিমিয়াম কোয়ালিটি।</p>
+                    <a href="https://www.facebook.com/profile.php?id=61576644600213" target="_blank" class="order-btn">অর্ডার করতে ইনবক্স করুন</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=400&q=80" alt="Saree" class="product-img">
+                <div class="product-info">
+                    <h3>ঐতিহ্যবাহী সিল্ক শাড়ি</h3>
+                    <p>আরামদায়ক এবং চমৎকার ডিজাইনের সিল্ক শাড়ি।</p>
+                    <a href="https://www.facebook.com/profile.php?id=61576644600213" target="_blank" class="order-btn">অর্ডার করতে ইনবক্স করুন</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1608748010899-18f300247112?auto=format&fit=crop&w=400&q=80" alt="Cosmetics" class="product-img">
+                <div class="product-info">
+                    <h3>অন্যান্য সামগ্রী ও কসমেটিক্স</h3>
+                    <p>আপনার রূপচর্চায় আকর্ষণীয় সব কসমেটিক্স কালেকশন।</p>
+                    <a href="https://www.facebook.com/profile.php?id=61576644600213" target="_blank" class="order-btn">অর্ডার করতে ইনবক্স করুন</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-info">
+            <h3>যোগাযোগ ও ঠিকানা</h3>
+            <p>📍 কুমার পাড়া, রাজশাহী, বাংলাদেশ।</p>
+            <p>অর্ডার বা যেকোনো প্রয়োজনে আমাদের ফেসবুক পেজে মেসেজ দিন।</p>
+        </div>
+        <a href="https://www.facebook.com/profile.php?id=61576644600213" target="_blank" class="fb-button">আমাদের ফেসবুক পেজ (Susmita's World)</a>
+        <p style="margin-top: 30px; font-size: 0.9rem; opacity: 0.5;">&copy; 2026 Susmita's World. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
